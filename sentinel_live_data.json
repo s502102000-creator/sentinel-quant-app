@@ -1,71 +1,71 @@
 {
     "status": "success",
     "source": "Yahoo v8 + TradingView + CNN + FRED/AAII (15/15 live)",
-    "updated_at": "2026-12-04 10:31:46",
+    "updated_at": "2026-12-05 02:46:14",
     "diagnostics": {
         "indicators": {
             "cnnScore": {
-                "value": 47.1,
+                "value": 39.8,
                 "live": true,
                 "source": "CNN curl_cffi"
             },
             "qqq": {
-                "value": 672.16,
+                "value": 654.41,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "spy": {
-                "value": 739.18,
+                "value": 728.08,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "vix": {
-                "value": 20.59,
+                "value": 21.67,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "dxy": {
-                "value": 105.23,
+                "value": 104.94,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "hyg": {
-                "value": 76.33,
+                "value": 76.35,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "lqd": {
-                "value": 102.97,
+                "value": 103.24,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "us10y": {
-                "value": 5.07,
+                "value": 5.02,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "us02y": {
-                "value": 4.86,
+                "value": 4.81,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "vvix": {
-                "value": 88.18,
+                "value": 101.44,
                 "live": true,
                 "source": "Yahoo Finance v8"
             },
             "skew": {
-                "value": 155.07,
+                "value": 152.23,
                 "live": true,
                 "source": "Yahoo Finance v8"
             },
             "qqq60ema": {
-                "value": 689.27,
+                "value": 688.13,
                 "live": true,
                 "source": "Yahoo 60EMA (live)"
             },
             "spy60ema": {
-                "value": 748.92,
+                "value": 748.24,
                 "live": true,
                 "source": "Yahoo 60EMA (live)"
             },
@@ -82,25 +82,25 @@
         }
     },
     "data": {
-        "qqq": 672.16,
-        "spy": 739.18,
-        "vix": 20.59,
-        "dxy": 105.23,
-        "hyg": 76.33,
-        "lqd": 102.97,
-        "us10y": 5.07,
-        "us02y": 4.86,
-        "vvix": 88.18,
-        "skew": 155.07,
-        "cnnScore": 47.1,
-        "cnnRating": "neutral",
+        "qqq": 654.41,
+        "spy": 728.08,
+        "vix": 21.67,
+        "dxy": 104.94,
+        "hyg": 76.35,
+        "lqd": 103.24,
+        "us10y": 5.02,
+        "us02y": 4.81,
+        "vvix": 101.44,
+        "skew": 152.23,
+        "cnnScore": 39.8,
+        "cnnRating": "fear",
         "yieldSpread": 0.21,
-        "hygLqdRatio": 0.741,
-        "vvixVixRatio": 4.28,
-        "qqq60ema": 689.27,
-        "spy60ema": 748.92,
-        "qqqDeduct": -2.48,
-        "spyDeduct": -1.3,
+        "hygLqdRatio": 0.74,
+        "vvixVixRatio": 4.68,
+        "qqq60ema": 688.13,
+        "spy60ema": 748.24,
+        "qqqDeduct": -4.9,
+        "spyDeduct": -2.69,
         "aaiiSpread": 8.0,
         "weiVal": 3.75
     }
