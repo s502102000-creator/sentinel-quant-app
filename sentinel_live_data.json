@@ -1,78 +1,78 @@
 {
     "status": "success",
-    "source": "Yahoo v8 + TradingView + CNN + FRED/AAII (14/15 live)",
-    "updated_at": "2026-12-19 00:08:01",
+    "source": "Yahoo v8 + TradingView + CNN + FRED/AAII (15/15 live)",
+    "updated_at": "2026-12-22 02:34:04",
     "diagnostics": {
         "indicators": {
             "cnnScore": {
-                "value": 40.4,
+                "value": 40.1,
                 "live": true,
                 "source": "CNN curl_cffi"
             },
             "qqq": {
-                "value": 677.9,
+                "value": 677.99,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "spy": {
-                "value": 727.39,
+                "value": 731.48,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "vix": {
-                "value": 17.39,
+                "value": 17.0,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "dxy": {
-                "value": 106.44,
+                "value": 106.24,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "hyg": {
-                "value": 76.04,
+                "value": 76.16,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "lqd": {
-                "value": 103.2,
+                "value": 102.97,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "us10y": {
-                "value": 4.99,
+                "value": 5.02,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "us02y": {
-                "value": 4.82,
+                "value": 4.86,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "vvix": {
-                "value": 87.58,
+                "value": 87.38,
                 "live": true,
                 "source": "Yahoo Finance v8"
             },
             "skew": {
-                "value": 147.39,
+                "value": 150.7,
                 "live": true,
                 "source": "Yahoo Finance v8"
             },
             "qqq60ema": {
-                "value": 676.45,
+                "value": 676.5,
                 "live": true,
                 "source": "Yahoo 60EMA (live)"
             },
             "spy60ema": {
-                "value": 737.55,
+                "value": 737.35,
                 "live": true,
                 "source": "Yahoo 60EMA (live)"
             },
             "weiVal": {
                 "value": 2.6,
-                "live": false,
-                "source": "上次成功值 (2026-12-18 00:14:07)"
+                "live": true,
+                "source": "FRED WEI (2026-12-12)"
             },
             "aaiiSpread": {
                 "value": -1.0,
@@ -82,25 +82,25 @@
         }
     },
     "data": {
-        "qqq": 677.9,
-        "spy": 727.39,
-        "vix": 17.39,
-        "dxy": 106.44,
-        "hyg": 76.04,
-        "lqd": 103.2,
-        "us10y": 4.99,
-        "us02y": 4.82,
-        "vvix": 87.58,
-        "skew": 147.39,
-        "cnnScore": 40.4,
+        "qqq": 677.99,
+        "spy": 731.48,
+        "vix": 17.0,
+        "dxy": 106.24,
+        "hyg": 76.16,
+        "lqd": 102.97,
+        "us10y": 5.02,
+        "us02y": 4.86,
+        "vvix": 87.38,
+        "skew": 150.7,
+        "cnnScore": 40.1,
         "cnnRating": "fear",
-        "yieldSpread": 0.17,
-        "hygLqdRatio": 0.737,
-        "vvixVixRatio": 5.04,
-        "qqq60ema": 676.45,
-        "spy60ema": 737.55,
-        "qqqDeduct": 0.21,
-        "spyDeduct": -1.38,
+        "yieldSpread": 0.16,
+        "hygLqdRatio": 0.74,
+        "vvixVixRatio": 5.14,
+        "qqq60ema": 676.5,
+        "spy60ema": 737.35,
+        "qqqDeduct": 0.22,
+        "spyDeduct": -0.8,
         "aaiiSpread": -1.0,
         "weiVal": 2.6
     }
