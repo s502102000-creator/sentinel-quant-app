@@ -1,46 +1,46 @@
 {
     "status": "success",
     "source": "Yahoo v8 + TradingView + CNN + FRED/AAII (15/15 live)",
-    "updated_at": "2026-12-24 01:12:07",
+    "updated_at": "2026-12-25 01:06:04",
     "diagnostics": {
         "indicators": {
             "cnnScore": {
-                "value": 48.7,
+                "value": 54.3,
                 "live": true,
                 "source": "CNN curl_cffi"
             },
             "qqq": {
-                "value": 677.26,
+                "value": 680.84,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "spy": {
-                "value": 734.44,
+                "value": 740.23,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "vix": {
-                "value": 15.68,
+                "value": 14.82,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "dxy": {
-                "value": 106.32,
+                "value": 106.12,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "hyg": {
-                "value": 76.2,
+                "value": 76.37,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "lqd": {
-                "value": 103.03,
+                "value": 103.04,
                 "live": true,
                 "source": "TradingView Scanner"
             },
             "us10y": {
-                "value": 5.01,
+                "value": 5.03,
                 "live": true,
                 "source": "TradingView Scanner"
             },
@@ -50,58 +50,58 @@
                 "source": "TradingView Scanner"
             },
             "vvix": {
-                "value": 81.53,
+                "value": 79.12,
                 "live": true,
                 "source": "Yahoo Finance v8"
             },
             "skew": {
-                "value": 154.8,
+                "value": 152.37,
                 "live": true,
                 "source": "Yahoo Finance v8"
             },
             "qqq60ema": {
-                "value": 676.26,
+                "value": 676.29,
                 "live": true,
                 "source": "Yahoo 60EMA (live)"
             },
             "spy60ema": {
-                "value": 737.07,
+                "value": 736.99,
                 "live": true,
                 "source": "Yahoo 60EMA (live)"
             },
             "weiVal": {
-                "value": 2.6,
+                "value": 3.33,
                 "live": true,
-                "source": "FRED WEI (2026-12-12)"
+                "source": "FRED WEI (2026-12-19)"
             },
             "aaiiSpread": {
-                "value": -1.0,
+                "value": 8.3,
                 "live": true,
-                "source": "AAII survey (December 16, 2026)"
+                "source": "AAII survey (December 23, 2026)"
             }
         }
     },
     "data": {
-        "qqq": 677.26,
-        "spy": 734.44,
-        "vix": 15.68,
-        "dxy": 106.32,
-        "hyg": 76.2,
-        "lqd": 103.03,
-        "us10y": 5.01,
+        "qqq": 680.84,
+        "spy": 740.23,
+        "vix": 14.82,
+        "dxy": 106.12,
+        "hyg": 76.37,
+        "lqd": 103.04,
+        "us10y": 5.03,
         "us02y": 4.86,
-        "vvix": 81.53,
-        "skew": 154.8,
-        "cnnScore": 48.7,
+        "vvix": 79.12,
+        "skew": 152.37,
+        "cnnScore": 54.3,
         "cnnRating": "neutral",
-        "yieldSpread": 0.15,
-        "hygLqdRatio": 0.74,
-        "vvixVixRatio": 5.2,
-        "qqq60ema": 676.26,
-        "spy60ema": 737.07,
-        "qqqDeduct": 0.15,
-        "spyDeduct": -0.36,
-        "aaiiSpread": -1.0,
-        "weiVal": 2.6
+        "yieldSpread": 0.17,
+        "hygLqdRatio": 0.741,
+        "vvixVixRatio": 5.34,
+        "qqq60ema": 676.29,
+        "spy60ema": 736.99,
+        "qqqDeduct": 0.67,
+        "spyDeduct": 0.44,
+        "aaiiSpread": 8.3,
+        "weiVal": 3.33
     }
 }
