@@ -1,11 +1,11 @@
 {
     "status": "success",
     "source": "Yahoo v8 + TradingView + CNN + FRED/AAII (15/15 live)",
-    "updated_at": "2027-01-01 01:47:47",
+    "updated_at": "2027-01-02 01:49:51",
     "diagnostics": {
         "indicators": {
             "cnnScore": {
-                "value": 40.8,
+                "value": 40.7,
                 "live": true,
                 "source": "CNN curl_cffi"
             },
@@ -60,12 +60,12 @@
                 "source": "Yahoo Finance v8"
             },
             "qqq60ema": {
-                "value": 676.24,
+                "value": 675.79,
                 "live": true,
                 "source": "Yahoo 60EMA (live)"
             },
             "spy60ema": {
-                "value": 736.87,
+                "value": 736.43,
                 "live": true,
                 "source": "Yahoo 60EMA (live)"
             },
@@ -92,15 +92,15 @@
         "us02y": 4.98,
         "vvix": 88.19,
         "skew": 148.2,
-        "cnnScore": 40.8,
+        "cnnScore": 40.7,
         "cnnRating": "fear",
         "yieldSpread": 0.22,
         "hygLqdRatio": 0.744,
         "vvixVixRatio": 4.99,
-        "qqq60ema": 676.24,
-        "spy60ema": 736.87,
-        "qqqDeduct": -2.03,
-        "spyDeduct": -1.83,
+        "qqq60ema": 675.79,
+        "spy60ema": 736.43,
+        "qqqDeduct": -1.96,
+        "spyDeduct": -1.77,
         "aaiiSpread": 5.9,
         "weiVal": 3.25
     }
